@@ -1,0 +1,4 @@
+__pycache__/
+*.db
+restore_tmp.db
+.env
